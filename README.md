@@ -16,7 +16,7 @@ No AOD, a composição e o relógio mantêm a posição e o tamanho da tela ativ
 | --- | --- | --- |
 | `active2-round` | Amazfit Active 2 Round | 466 × 466 px |
 | `bip6-square` | Amazfit Bip 6 | 390 × 450 px |
-| `bip6-max-square` | Amazfit Bip 6 Max | 480 × 480 px |
+| `bip6-max-square` | Amazfit Bip Max | 480 × 480 px |
 
 A hora é desenhada por um widget `IMG_TIME` e vem do relógio do dispositivo. Os PNGs dos algarismos são apenas a aparência dos números; eles não representam um horário fixo.
 
@@ -112,24 +112,28 @@ Para gerar a prévia local e o QR em um único passo, entre na pasta do projeto 
 
 O computador e o telefone precisam estar na mesma rede Wi-Fi/LAN. Deixe o terminal aberto até concluir a instalação; fechar o comando encerra o servidor e invalida aquela prévia.
 
+O argumento `--target` recebe o nome do dispositivo reconhecido pelo Zeus. Use exatamente um destes nomes: `Amazfit Active 2 NFC (Round)`, `Amazfit Active 2 (Round)`, `Amazfit Bip 6` ou `Amazfit Bip Max`. As chaves `active2-round`, `bip6-square` e `bip6-max-square` identificam configurações do projeto, mas não são valores válidos para `--target`.
+
 ### Amazfit Active 2 Round
 
 Na pasta do projeto:
 
 ```powershell
-zeus preview --local --target active2-round
+zeus preview --local --target "Amazfit Active 2 (Round)"
 ```
+
+Para a variante NFC do Active 2, use `"Amazfit Active 2 NFC (Round)"` no lugar do nome acima.
 
 ### Amazfit Bip 6
 
 ```powershell
-zeus preview --local --target bip6-square
+zeus preview --local --target "Amazfit Bip 6"
 ```
 
 ### Amazfit Bip 6 Max
 
 ```powershell
-zeus preview --local --target bip6-max-square
+zeus preview --local --target "Amazfit Bip Max"
 ```
 
 Se o computador tiver mais de uma conexão de rede ou o QR usar um endereço inacessível pelo telefone, descubra o IPv4 da conexão Wi-Fi com:
@@ -140,8 +144,10 @@ ipconfig
 
 Use o endereço IPv4 da placa conectada à mesma rede do telefone. Por exemplo:
 
+Com o nome de dispositivo aceito pelo CLI, o exemplo completo fica assim:
+
 ```powershell
-zeus preview --local --target active2-round --host 192.168.1.25
+zeus preview --local --target "Amazfit Active 2 (Round)" --host 192.168.1.25
 ```
 
 Troque `192.168.1.25` pelo endereço mostrado no seu computador. Se o Windows perguntar se o Node.js pode aceitar conexões na rede privada, permita para a rede doméstica em uso.
@@ -176,6 +182,7 @@ Confirme também que o comando contém `--local`. Sem essa opção, o preview po
 - Conecte telefone e computador à mesma rede local; redes de convidados podem bloquear comunicação entre aparelhos.
 - Desative temporariamente VPN ou proxy no telefone e no computador.
 - Selecione o alvo que corresponde exatamente ao modelo do relógio.
+- Para `--target`, use o nome reconhecido pelo Zeus, por exemplo `"Amazfit Bip 6"`; `active2-round` e outras chaves do `app.json` não são nomes de dispositivo aceitos nesse argumento.
 - Se o servidor anunciou o endereço errado, repita o comando com `--host` e o IPv4 do computador.
 - Verifique se o firewall do Windows permitiu conexões do Node.js na rede privada.
 
