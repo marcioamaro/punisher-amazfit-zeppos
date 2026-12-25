@@ -66,11 +66,11 @@ npm config get prefix
 
 ## 3. Baixar o projeto
 
-Como este repositório é privado, a conta GitHub que fará o clone precisa ter acesso a ele. Com Git instalado e autenticado no GitHub, execute:
+Este repositório é público. Com Git instalado, execute:
 
 ```powershell
-git clone https://github.com/marcioamaro/punisher-aod-igual.git
-cd punisher-aod-igual
+git clone https://github.com/marcioamaro/punisher-amazfit-zeppos.git
+cd punisher-amazfit-zeppos
 ```
 
 Não é preciso executar `npm install` dentro do projeto para compilar: o Zeus CLI global contém as ferramentas necessárias.
