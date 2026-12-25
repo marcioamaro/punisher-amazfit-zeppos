@@ -108,7 +108,9 @@ Os nomes podem variar um pouco entre versões e idiomas do app. A opção de lei
 
 ## 6. Gerar e ler o QR local
 
-O modo `--local` cria um servidor temporário no computador e mostra no terminal um QR que aponta para esse servidor. O computador e o telefone precisam estar na mesma rede Wi-Fi/LAN. Deixe o terminal aberto até concluir a instalação.
+Para gerar a prévia local e o QR em um único passo, entre na pasta do projeto e rode `zeus preview --local` com o alvo do seu relógio. **Não precisa rodar `zeus build` antes**: o comando de preview compila o alvo escolhido, inicia um servidor HTTP temporário no computador e mostra o QR no terminal. O QR aponta para esse servidor local, não para um pacote publicado no Open Platform.
+
+O computador e o telefone precisam estar na mesma rede Wi-Fi/LAN. Deixe o terminal aberto até concluir a instalação; fechar o comando encerra o servidor e invalida aquela prévia.
 
 ### Amazfit Active 2 Round
 
