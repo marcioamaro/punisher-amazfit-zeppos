@@ -1,0 +1,121 @@
+{
+  "configVersion": "v3",
+  "app": {
+    "appId": 10001275,
+    "appName": "Punisher Skull",
+    "appType": "watchface",
+    "version": {
+      "code": 6,
+      "name": "1.0.5"
+    },
+    "icon": "preview.png",
+    "vender": "Personal Watchface",
+    "description": "Punisher-inspired skull digital watch face for round and square Amazfit devices",
+    "cover": [
+      "assets/active2-round/preview.png"
+    ]
+  },
+  "permissions": [],
+  "runtime": {
+    "apiVersion": {
+      "minVersion": "2.0.0",
+      "compatible": "2.0.0",
+      "target": "2.0.0"
+    }
+  },
+  "targets": {
+    "active2-round": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "active2_1",
+          "deviceSource": 8913152
+        },
+        {
+          "name": "active2_2",
+          "deviceSource": 8913153
+        },
+        {
+          "name": "active2_3",
+          "deviceSource": 8913155
+        },
+        {
+          "name": "active2_4",
+          "deviceSource": 8913159
+        },
+        {
+          "name": "active2_5",
+          "deviceSource": 10092800
+        },
+        {
+          "name": "active2_6",
+          "deviceSource": 10092801
+        },
+        {
+          "name": "active2_7",
+          "deviceSource": 10092803
+        },
+        {
+          "name": "active2_8",
+          "deviceSource": 10092807
+        }
+      ],
+      "designWidth": 466
+    },
+    "bip6-square": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "bip6",
+          "deviceSource": 9765120
+        },
+        {
+          "name": "bip6_w",
+          "deviceSource": 9765121
+        },
+        {
+          "name": "bip6_3",
+          "deviceSource": 10158337
+        }
+      ],
+      "designWidth": 390
+    },
+    "bip6-max-square": {
+      "module": {
+        "watchface": {
+          "path": "watchface/index",
+          "main": 1,
+          "lockscreen": 1
+        }
+      },
+      "platforms": [
+        {
+          "name": "bip6_max",
+          "deviceSource": 11206915
+        }
+      ],
+      "designWidth": 480
+    }
+  },
+  "i18n": {
+    "pt": {
+      "appName": "Punisher Skull"
+    },
+    "en-US": {
+      "appName": "Punisher Skull"
+    }
+  },
+  "defaultLanguage": "pt"
+}

@@ -1,0 +1,7 @@
+# Zeus CLI production output
+dist/
+
+# Local JavaScript and tool caches
+node_modules/
+.zeus/
+*.log
